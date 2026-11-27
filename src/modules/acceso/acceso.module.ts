@@ -1,7 +1,6 @@
 import { Module } from '@nestjs/common';
 import { AccesoController } from './acceso.controller';
 import { AccesoService } from './acceso.service';
-import { AccesoService } from './acceso.service';
 
 @Module({
   controllers: [AccesoController],
